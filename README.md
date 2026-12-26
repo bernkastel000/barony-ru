@@ -1,5 +1,7 @@
 # Barony 5.0.2 | Russian Translation by BERN
 
+![Barony 5.0.2 | Русский перевод](./Barony-social.jpg)
+
 **Русификатор Barony 5.0.2 для Windows x64.** Скачай один из двух ZIP с названием BERN в разделе **Assets**.
 
 | Как ты играешь | Какой файл скачать |
